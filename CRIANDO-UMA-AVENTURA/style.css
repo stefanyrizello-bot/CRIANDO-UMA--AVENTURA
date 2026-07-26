@@ -1,0 +1,14 @@
+body { 
+    background-color: #d0f30985;
+    color: rgb(8, 5, 1); 
+    font-family: "Fascinate", system-ui; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 700px; 
+    margin: 0; } 
+button { 
+    background-color: rgb(1, 8, 3); 
+    color: beige;
+     font-family: "Fascinate", system-ui;
+}
